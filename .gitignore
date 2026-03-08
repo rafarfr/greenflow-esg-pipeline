@@ -1,0 +1,13 @@
+# Ambientes virtuais
+.venv/
+venv/
+
+# Arquivos de ambiente (SEGURANÇA)
+.env
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos de dados locais (Opcional, se quiser subir o csv, deixe comentado)
+# data/

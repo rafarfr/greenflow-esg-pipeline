@@ -1,0 +1,6 @@
+id,usina,tipo,latitude,longitude,capacidade_mw,inicio_operacao
+1,Solar do Sertão I,Solar,-10.8901,-41.2309,30,2021-05-10
+2,Ventos do Sul,Eolica,-30.0346,-51.2177,50,2019-11-20
+3,Parque Solar Horizonte,Solar,-22.9068,-43.1729,15,2023-01-15
+4,Eolica da Serra,Eolica,-4.5678,-38.9012,42,2020-08-30
+5,Solar Futuro,Solar,-15.7938,-47.8827,25,2022-03-12
